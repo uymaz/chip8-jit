@@ -1,0 +1,7 @@
+build/
+out/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+.DS_Store
